@@ -83,7 +83,7 @@ Antes de ejecutar nada, el agente comprueba la **huella SHA-256** y una **firma 
 Cada versión incluye `latest.json` con la huella SHA-256 del instalador. Para comprobarla en PowerShell:
 
 ```powershell
-Get-FileHash .\DeskLink-Setup-1.1.1.exe -Algorithm SHA256
+Get-FileHash .\DeskLink-Setup-1.2.1.exe -Algorithm SHA256
 ```
 
 El resultado debe coincidir con el campo `sha256` de `latest.json` de esa misma versión.
